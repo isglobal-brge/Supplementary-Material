@@ -2,8 +2,11 @@
 
 This directory contains scripts and files supporting publications from the BRGE lab. These include:
 
-**Cáceres et al., 2025** [(Supp Material)](https://github.com/isglobal-brge/Supplementary-Material/tree/master/Caceres_2025)
+**Nacher-Castellet et al., 2027** [(Supp Material)](https://github.com/isglobal-brge/Supplementary-Material/tree/master/Nacher_2027)
+>To be supplied
 
+**Cáceres et al., 2025** [(Supp Material)](https://github.com/isglobal-brge/Supplementary-Material/tree/master/Caceres_2025)
+>X-chromosome inactivation (XCI) is a fundamental mechanism in placental mammals that compensates for gene dosage differences between sexes. Using methylation levels of genes under XCI, we establish defective levels of XCI as a new source of interindividual variation among cancer types in females, characterized by a significant and consistent lowering of XIST expression and enrichment of differentially expressed genes under XCI. We show that defective XCI is an additive factor to the cancer risk of XCI escape deregulation in women. Defective XCI of more than 10% has an attributable risk of 40% among 12 different cancers from The Cancer Genome Atlas. Validations between independent studies of breast cancer samples show that defective XCI increases triple-negative subtype frequency, decreases survival rates, and is reduced by chemotherapy treatment. Mechanistically, it is associated with somatic mutations at TP53 and top MYC gains. In independent studies, defective XCI is detectable in blood and increases with aging, menopause, and cancer diagnosis.
 
 **Ruiz-Arenas, Carlos et al., 2023** [(Supp Material)](https://github.com/isglobal-brge/Supplementary-Material/tree/master/Ruiz_Arenas_2023)
 
